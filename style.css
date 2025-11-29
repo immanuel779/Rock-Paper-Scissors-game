@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, rgb(231, 157, 19), rgb(87, 228, 162));
+    font-family: sans-serif;
+    color: white;
+}
+
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    gap: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.options button {
+    padding: 15px 30px;
+    font-size: 2rem;
+    cursor: pointer;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    margin: 5px;
+    transition: transform 0.2s;
+}
+
+.options button:hover {
+    transform: scale(1.1);
+}
+
+#results-msg {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 1.5em; /* Prevents layout shift when message appears */
+}
+
+#score {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.reset-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
